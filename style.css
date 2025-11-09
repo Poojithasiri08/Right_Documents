@@ -1,0 +1,88 @@
+.lang-toggle {
+  position:absolute;
+  top:25px;
+  right:35px;
+}
+.lang-toggle button {
+  background:linear-gradient(90deg,#0b7cff,#00b2ff);
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  padding:6px 12px;
+  font-weight:600;
+  cursor:pointer;
+  transition:background .2s ease;
+}
+.lang-toggle button:hover {
+  background:linear-gradient(90deg,#0a66d8,#0091e5);
+}
+
+
+:root {
+  --bg1:#f5fbff;
+  --accent:#0b7cff;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --radius:16px;
+}
+*{box-sizing:border-box;font-family:"Poppins",sans-serif;}
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--bg1),#fff);
+  color:#0f172a;
+  padding:28px;
+}
+.header{text-align:center;margin-bottom:20px;}
+.title{font-size:34px;font-weight:700;color:var(--accent);margin:0;}
+.subtitle{font-size:15px;color:var(--muted);margin-top:8px;}
+.search-wrap{display:flex;justify-content:center;margin:24px 0;}
+.search{width:100%;max-width:900px;display:flex;gap:8px;align-items:center;background:var(--card);border-radius:12px;padding:10px;box-shadow:0 6px 18px rgba(11,124,255,0.08);}
+.search input{border:0;outline:0;font-size:16px;flex:1;padding:8px 12px;}
+.search .hint{color:var(--muted);font-size:18px;}
+
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;max-width:1100px;margin:0 auto 26px auto;}
+.cat-card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 6px 16px rgba(11,124,255,0.06);cursor:pointer;transition:transform .18s ease,box-shadow .18s ease;display:flex;gap:12px;align-items:center;}
+.cat-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,124,255,0.08);}
+.cat-icon{width:50px;height:50px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;}
+.ic-all{background:linear-gradient(135deg,#0b7cff,#00b2ff);}
+.ic-land{background:linear-gradient(135deg,#0b9f6b,#1fd3a3);}
+.ic-cert{background:linear-gradient(135deg,#ff7a59,#ffb46b);}
+.ic-lic{background:linear-gradient(135deg,#a86bff,#cf9bff);}
+.ic-reg{background:linear-gradient(135deg,#ff6bb2,#ff8fd1);}
+.ic-pens{background:linear-gradient(135deg,#5aa3ff,#7dd0ff);}
+.ic-agri{background:linear-gradient(135deg,#6fbf3f,#b8e986);}
+.ic-misc{background:linear-gradient(135deg,#9aa1ff,#b7c2ff);}
+.cat-body{flex:1;}
+.cat-title{font-weight:600;margin:0;}
+.cat-sub{font-size:13px;color:var(--muted);margin-top:6px;}
+
+.container{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 360px;gap:20px;}
+@media(max-width:980px){.container{grid-template-columns:1fr;}.side-panel{order:2;}}
+
+.services-area{background:#fff;border-radius:14px;padding:18px;box-shadow:0 8px 24px rgba(16,24,40,0.06);}
+.section-title{font-weight:700;margin:0 0 10px 0;color:var(--accent);}
+.search-label{font-weight:600;color:var(--accent);margin-bottom:10px;}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
+.service-card{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 6px 16px rgba(13,20,40,0.05);cursor:pointer;transition:transform .14s ease,box-shadow .14s ease;}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,124,255,0.06);}
+.service-name{font-weight:600;margin:0 0 6px 0;}
+.meta{font-size:13px;color:var(--muted);margin:0;}
+.side-panel{background:#fff;border-radius:14px;padding:16px;box-shadow:0 8px 24px rgba(16,24,40,0.06);}
+.details-title{font-size:16px;font-weight:700;margin:0 0 8px 0;color:var(--accent);}
+.docs-list{margin:8px 0 16px 0;padding-left:20px;}
+.docs-list li{margin:6px 0;}
+.btn{padding:8px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:600;color:#fff;}
+.btn-copy{background:linear-gradient(90deg,#0b7cff,#00b2ff);}
+.btn-download{background:linear-gradient(90deg,#10b981,#34d399);}
+.empty{text-align:center;padding:20px;color:var(--muted);}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:20px;}
+/* ===== Fade-in Animation for Details Panel ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#details {
+  animation: fadeIn 0.4s ease forwards;
+}
+

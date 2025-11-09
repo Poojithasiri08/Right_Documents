@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RIGHT DOCUMENTS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+  <div class="lang-toggle">
+    <button id="langBtn">తెలుగు</button>
+  </div>
+  <h1 class="title" id="mainTitle">RIGHT DOCUMENTS</h1>
+  <div class="subtitle" id="subTitle">
+    Find the exact documents you need for every government service — quick and easy!
+  </div>
+</div>
+
+
+  <div class="search-wrap">
+    <div class="search">
+      <input id="searchInput" placeholder="Search for a service (e.g., Income Certificate, Patta, Arm Licence)..." />
+      <div class="hint">🔍</div>
+    </div>
+  </div>
+
+  <div class="categories" id="categories">
+    <div class="cat-card" data-cat="all">
+      <div class="cat-icon ic-all">A</div>
+      <div class="cat-body">
+        <div class="cat-title">All Services</div>
+        <div class="cat-sub">View every service</div>
+      </div>
+    </div>
+    <div class="cat-card" data-cat="land">
+      <div class="cat-icon ic-land">L</div>
+      <div class="cat-body">
+        <div class="cat-title">Land & Property</div>
+        <div class="cat-sub">Patta, ROR, etc.</div>
+      </div>
+    </div>
+    <div class="cat-card" data-cat="cert">
+      <div class="cat-icon ic-cert">C</div>
+      <div class="cat-body">
+        <div class="cat-title">Certificates</div>
+        <div class="cat-sub">Caste, Income, etc.</div>
+      </div>
+    </div>
+    <div class="cat-card" data-cat="lic">
+      <div class="cat-icon ic-lic">P</div>
+      <div class="cat-body">
+        <div class="cat-title">Licenses</div>
+        <div class="cat-sub">Arm, Trade, NOC</div>
+      </div>
+    </div>
+    <div class="cat-card" data-cat="reg">
+      <div class="cat-icon ic-reg">R</div>
+      <div class="cat-body">
+        <div class="cat-title">Registration</div>
+        <div class="cat-sub">Birth, Death, Name</div>
+      </div>
+    </div>
+    <div class="cat-card" data-cat="pens">
+      <div class="cat-icon ic-pens">P</div>
+      <div class="cat-body">
+        <div class="cat-title">Pensions</div>
+        <div class="cat-sub">Old Age, Widow</div>
+      </div>
+    </div>
+    <div class="cat-card" data-cat="agri">
+      <div class="cat-icon ic-agri">G</div>
+      <div class="cat-body">
+        <div class="cat-title">Agriculture</div>
+        <div class="cat-sub">Farmer, Adangal</div>
+      </div>
+    </div>
+    <div class="cat-card" data-cat="misc">
+      <div class="cat-icon ic-misc">M</div>
+      <div class="cat-body">
+        <div class="cat-title">Miscellaneous</div>
+        <div class="cat-sub">Copies, Aadhaar</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="services-area">
+      <div id="searchLabel" class="search-label" style="display:none;">Search Results:</div>
+      <div class="section-title" id="servicesTitle">All Services</div>
+      <div id="serviceGrid" class="service-grid"></div>
+      <div id="emptyState" class="empty" style="display:none;">No services found.</div>
+    </div>
+
+    <div class="side-panel">
+      <div id="detailsEmpty">
+        <div class="details-title">Select a service to view required documents</div>
+      </div>
+      <div id="details" style="display:none;">
+        <div class="details-title" id="detailTitle"></div>
+        <div style="font-size:13px;color:var(--muted);" id="detailMeta"></div>
+        <ul class="docs-list" id="docList"></ul>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn-copy" id="copyBtn">Copy Documents</button>
+          <button class="btn btn-download" id="downloadBtn">Download Documents</button>
+        </div>
+        <div id="downloadHint" style="display:none;margin-top:10px;color:var(--muted);font-size:13px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 RIGHT DOCUMENTS | Designed by Poojitha 💙</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
